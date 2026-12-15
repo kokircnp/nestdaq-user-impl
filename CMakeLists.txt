@@ -175,7 +175,7 @@ message(STATUS "UHBOOK_HEADER:    ${UHBOOK_HEADER}")
 # Sampler(for Emulator), Sink, FileSink, STFBuilder, TimeFrameBuilder
 #==============================================================================
 foreach(lvar IN ITEMS
-  Sampler; Sink; FileSink; STFBuilder;
+  Sampler; CnsBridgeSampler; Sink; FileSink; STFBuilder;
   TimeFrameBuilder; TFBFilePlayer; STFBFilePlayer;
   TimeFrameSlicerByLogicTiming;
 #  fltcoin;
